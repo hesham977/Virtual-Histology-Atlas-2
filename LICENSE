@@ -1,0 +1,53 @@
+Virtual Histology Atlas
+Copyright (c) 2026 Prof. Hesham N. Mustafa
+
+This repository holds three kinds of material under different terms: the program code (part A, GNU AGPL 3.0), the original
+scientific content (part B, all rights reserved) and third-party material (part C, the owners' licences).
+
+=== A. PROGRAM CODE - GNU AGPL, version 3 (AGPL-3.0-only) ===
+Covers the code that runs the site (HTML, CSS, JavaScript and tools), except the files and content named in part B.
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General
+Public License, version 3, as published by the Free Software Foundation. The full text is in LICENSE-AGPL-3.0.txt.
+Anyone who runs a modified version on a website must offer the complete source code of that version, under the same
+licence, to its users (section 13).
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied
+warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Affero General Public License for details.
+
+Additional term under section 7(b) of that licence: copies and modified versions must keep the notice
+"Based on code by Prof. Hesham N. Mustafa, https://github.com/hesham977/Virtual-Histology-Atlas" in the source files and in the
+notices shown to users.
+
+For any other use of the code, a separate licence can be requested by e-mail: hesham9770@gmail.com
+
+=== B. ORIGINAL SCIENTIFIC CONTENT - ALL RIGHTS RESERVED ===
+Covers the question bank and clinical cases (data-qbank/), the lecture notes and tables (data-les/*.json, original texts), the other original texts, and the selection, arrangement and design of the atlas, apart from the adapted third-party material listed below
+("the Content"). The AGPL does not apply to the Content. Pictures and models that
+ATTRIBUTION.md lists under another licence keep that licence (part C).
+
+Allowed without asking:
+- Using the website free of charge at https://hesham977.github.io/Virtual-Histology-Atlas/ for personal study.
+- Showing the live website in a class, and linking to it.
+- Short quotation with full credit, and any other use that the law allows without permission.
+
+Everything else needs prior written permission. This includes copying, bulk downloading, re-hosting, modifying,
+translating, redistributing, selling, including the Content in another website, app, book or course, and using it to
+train or build datasets for artificial intelligence.
+Ask by e-mail before any such use: hesham9770@gmail.com
+State who you are, what you want to use, where and for how long. Permission exists only when Prof. Hesham N. Mustafa
+has agreed in writing. No reply means no permission.
+
+If an older note in this repository describes any of the Content as MIT-licensed, this file applies to this version and
+later ones. Since 25 December 2026 the program code is under the AGPL 3.0 instead of the MIT License. Versions published
+earlier under the MIT License stay available under that licence to people who received them.
+
+The Content is for education only. It is not a diagnostic tool and comes without warranty of any kind.
+
+=== C. THIRD-PARTY MATERIAL ===
+Keeps the licence of its owner. Nothing in this file limits the rights those licences give you.
+- Digital Histology, Virginia Commonwealth University; Michigan SecondLook Histology; Michigan Histology and Virtual
+  Microscopy (data-histo/), including the labels, translations and descriptions adapted from them - CC BY-NC-SA 4.0
+- Wikimedia Commons micrographs - each under its own licence, listed in COMMONS-CREDITS.md
+- Every other source - under the licence stated for it in ATTRIBUTION.md
+Full credits and the list of changes are in ATTRIBUTION.md.
